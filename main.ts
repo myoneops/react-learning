@@ -6,5 +6,5 @@ cool react componenet here
   nice
   beautiful yes
 very cool 
-  
+  amazing nice
 }
